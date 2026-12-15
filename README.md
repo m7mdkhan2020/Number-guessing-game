@@ -1,2 +1,3 @@
 # Number-guessing-game
-the computer picks number from 1 - 10 and the user try to find it
+The computer picks a number from 1 - 10, and the user tries to find it
+## project notes
